@@ -4,3 +4,8 @@ version = "0.3.0"
 edition = "2024"
 
 [dependencies]
+
+
+[[bin]]
+name = "todo"
+path = "src/main.rs"
